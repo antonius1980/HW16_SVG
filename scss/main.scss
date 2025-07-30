@@ -1,13 +1,9 @@
-
-@import 'vars';
-@import 'extends';
-@import 'mixins';
-
 * {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
   }
+  
   html,
   body {
     height: 100vh;
@@ -33,6 +29,7 @@
   .img-svg {
     width: 100px;
   }
+  
   .icon .layer_1 {
     fill: red;
   }
@@ -46,7 +43,7 @@
     fill: black;
   }
   .icon:hover .layer_3 {
-    fill: #484DE0;
+    fill: #484de0;
   }
 
   .footer {
@@ -69,19 +66,24 @@
     background: #EFEEF3;
     border-radius: 5px;
   }
-  .social__link:hover .social-icon path {
-    fill: #3DB370;
-  }
-  .social-icon path {
-    fill: #F80808;
-  }
-  .social-icon g .rect {
-    fill: #4A4FD7;
-  }
+  
+//   .social__link:hover .social-icon path {
+//     fill: #3DB370;
+//   }
+  
+//   .social-icon path {
+//     fill: #f80808;
+//   }
+
+//   .social-icon g .rect {
+//     fill: #4a4fd7;
+//   }
+
+  
   /* ---------- Стилі для іконок зі спрайту----------- */
   .social__link:hover .social__icon {
-    fill: #F90505;
+    fill: #f90505;
   }
-  .social-icon{
-    fill: #91FA21;
+  .social__icon{
+    fill: #91fa21;
   }
