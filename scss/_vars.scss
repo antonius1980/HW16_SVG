@@ -1,10 +1,52 @@
 $font-size-html: 10px;
 $font-size-main: 16px;
+$background-color-main: #fff;
 $font-family-main: "Roboto", sans-serif;
 $font-weight-main: 400;
+$dark-color-main: #16133D;
 
 $font-family-heading-1: "Nunito Sans", sans-serif;
 $font-weight-heading-1: 600;
+$font-color-heading-1: $dark-color-main;
+
+$accent-color: #3DB370;
+$accent-color-rgb: rgb(61, 179, 112);
+
+$container-width: 1200px;
 
 
-$container-width: 1170px;
+$lb-xs: 360px;
+$lb-sm: 576px;
+$lb-md: 768px;
+$lb-lg: 992px;
+$lb-xl: 1200px;
+$lb-xxl: 1400px;
+
+@media screen and (min-width: $lb-xxl) {
+  
+}
+
+@media screen and (max-width: $lb-xl) {
+  
+}
+
+@media screen and (max-width: $lb-lg) {
+
+	.container {
+		margin: 0 auto;
+		width: 90%;
+	}	
+
+}
+
+@media screen and (max-width: $lb-md) {
+  
+}
+
+@media screen and (max-width: $lb-sm) {
+  
+}
+
+@media screen and (max-width: $lb-xs) {
+  
+}
