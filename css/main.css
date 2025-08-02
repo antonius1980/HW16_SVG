@@ -685,7 +685,7 @@ body {
 .article__title {
   font-size: 1.6rem;
   line-height: 1.3em;
-  color: #7690A8;
+  color: #7690a8;
   margin: 0 0 15px 3px;
   text-transform: uppercase;
 }
@@ -710,7 +710,7 @@ body {
 .content-boxes__section {
   min-height: 340px;
   padding: 40px;
-  border: 1px solid #E5EAF4;
+  border: 1px solid #e5eaf4;
   border-radius: 8px;
 }
 .content-boxes__section:hover {
