@@ -1,23 +1,20 @@
 @use "include" as *;
 
 @media screen and (min-width: $lb-xxl) {
-  
 }
 
 @media screen and (max-width: $lb-xl) {
 	.container {
 		margin: 0 auto;
 		width: 90%;
-	}	
+	}
 
 	.main__container {
 		margin-block: 50px;
 	}
-
 }
 
 @media screen and (max-width: $lb-lg) {
-
 	.content-boxes {
 		flex-direction: column;
 
@@ -26,15 +23,12 @@
 			flex: 1 1 48%;
 		}
 	}
-
 }
 
 @media screen and (max-width: $lb-md) {
-  
 }
 
 @media screen and (max-width: $lb-sm) {
-
 	body {
 		font-size: 18px;
 	}
@@ -42,54 +36,49 @@
 	.container {
 		width: 98%;
 		text-align: center;
-	}	
+	}
 
 	.article {
 		&__title {
-		font-size: 2.0rem;
-			
+			font-size: 2rem;
 		}
 		&__subtitle {
-		font-size: 3.2rem;
-		margin-bottom: 30px;
+			font-size: 3.2rem;
+			margin-bottom: 30px;
 		}
 	}
 
-.content-article {
-
-  & + .content-article {
-    margin-top: 100px;
-  }
-
-}
-.content-boxes {
-
-	&__section {
-    min-height: auto;
-    padding: 40px 25px 20px;
+	.content-article {
+		& + .content-article {
+			margin-top: 100px;
+		}
 	}
+	.content-boxes {
+		&__section {
+			min-height: auto;
+			padding: 40px 25px 20px;
+		}
 
-	&__title {
-    font-size: 2.8rem;
+		&__title {
+			font-size: 2.8rem;
+		}
+
+		&__icon-container {
+			width: 96px;
+			height: 96px;
+			margin-inline: auto;
+		}
+
+		&__icon {
+			width: 64px;
+			max-height: 64px;
+		}
+
+		&__content {
+			margin-bottom: 30px;
+			line-height: 1.75em;
+		}
 	}
-
-	&__icon-container {
-    width: 96px;
-    height: 96px;
-	margin-inline: auto;
-	}
-
-	&__icon {
-		width:64px;
-    	max-height: 64px;
-	}
-
-	&__content {
-    margin-bottom: 30px;
-    line-height: 1.75em;
-	}
-
-}
 	.footer {
 		text-align: center;
 	}
@@ -97,18 +86,16 @@
 	.social {
 		justify-content: center;
 	}
-	
 }
 
 @media screen and (max-width: $lb-xs) {
- 	.container {
+	.container {
 		width: 100%;
-	}	 
+	}
 
 	.content-boxes {
 		&__section {
-		padding-inline: 15px;
+			padding-inline: 15px;
 		}
 	}
-
 }
